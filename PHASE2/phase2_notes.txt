@@ -1,0 +1,12 @@
+Yes. Write a tiny note in your Phase 2 notes:
+
+**pytest fixtures**
+- A fixture is a reusable test setup.
+- `@pytest.fixture` registers a function as a fixture.
+- Tests request fixtures through their function parameters.
+- pytest automatically executes the fixture and supplies its return value.
+- Useful for avoiding repeated setup across tests.
+
+That's enough. Don't spend more time on it now.
+
+Let's move to argparse.

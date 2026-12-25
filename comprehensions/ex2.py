@@ -22,3 +22,11 @@ new_numbers = [3, 7, 10, 12, 15, 18]
 
 results = [number ** 2 for number in new_numbers if number % 2 == 0]
 print(results)
+
+letters = ["A", "B"]
+numbers = [1, 2]
+
+pairs = [(letter,number) for letter in letters for number in numbers]
+
+print(pairs)
+
